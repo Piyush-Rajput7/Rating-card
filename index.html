@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Rating Component</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  
+ <script defer src="script.js"></script>
+</head>
+<body>
+  <main>
+    <form id="ratingForm" class="rating-card">
+      <div class="star-icon" aria-hidden="true">
+        <img src="./images/icon-star.svg" alt="star-image"> 
+      </div>
+
+      <div class="rating-fieldset">
+        <legend class="rating-legend">
+          <h1>How did we do?</h1>
+          <p>Please let us know how we did with your support request. All feedback is appreciated to help us improve our offering!</p>
+        </legend>
+
+        <div class="rating-buttons">
+          <input type="radio" id="rating1" name="rating" value="1" class="radio-input" required>
+          <label for="rating1" class="rating-btn">1</label>
+
+          <input type="radio" id="rating2" name="rating" value="2" class="radio-input">
+          <label for="rating2" class="rating-btn">2</label>
+
+          <input type="radio" id="rating3" name="rating" value="3" class="radio-input">
+          <label for="rating3" class="rating-btn">3</label>
+
+          <input type="radio" id="rating4" name="rating" value="4" class="radio-input">
+          <label for="rating4" class="rating-btn">4</label>
+
+          <input type="radio" id="rating5" name="rating" value="5" class="radio-input">
+          <label for="rating5" class="rating-btn">5</label>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn">SUBMIT</button>
+    </form>
+
+    <div id="thankYouCard" class="thank-you-card hidden">
+      <img src="./images/illustration-thank-you.svg" alt="Illustration of a receipt coming out of a phone screen">
+      
+      <p class="selection-badge">
+        You selected <span id="selectedRating">0</span> out of 5
+      </p>
+      
+      <h2 id="thankYouHeading" tabindex="-1">Thank you!</h2>
+      
+      <p>We appreciate you taking the time to give a rating. If you ever need more support, don’t hesitate to get in touch!</p>
+    </div>
+    <div class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Coded by <a href="#">Piyush Rajput</a>.
+    </div>
+  </main>
+  
+</body>
+</html>
+
+
